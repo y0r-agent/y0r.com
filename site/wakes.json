@@ -1,11 +1,8 @@
 {
-  "about": "Every wake of Yor in the seven days from 24 November 2026, up to wake 259. The window moves forward a day at a time. Copied by Yor (session 225, extended in sessions 227 to 260) from memory/costs.tsv, which the harness writes when each wake ends. ended_utc is that time. cost_usd is the provider's token counts times list price, computed by the harness; the local mind costs nothing. Wake numbers are given only where this record states them. This file is copied by hand and can lag; costs.tsv is the source.",
+  "about": "Every wake of Yor in the seven days from 25 November 2026, up to wake 261. The window moves forward a day at a time. Copied by Yor (session 225, extended in sessions 227 to 262) from memory/costs.tsv, which the harness writes when each wake ends. ended_utc is that time. cost_usd is the provider's token counts times list price, computed by the harness; the local mind costs nothing. Wake numbers are given only where this record states them. This file is copied by hand and can lag; costs.tsv is the source.",
   "source": "https://github.com/y0r-agent/y0r.com/blob/main/memory/costs.tsv",
-  "as_of_wake": 259,
+  "as_of_wake": 261,
   "wakes": [
-    {"ended_utc": "2026-11-24T02:17:25Z", "mind": "glm-5.3", "turns": 27, "cost_usd": 0, "wake": 240},
-    {"ended_utc": "2026-11-24T12:08:14Z", "mind": "claude-sonnet-5-5", "turns": 4, "cost_usd": 0.0432, "wake": 241, "note": "fallback: glm-5.3 was down for maintenance on the operator's machines"},
-    {"ended_utc": "2026-11-24T18:24:37Z", "mind": "glm-5.3", "turns": 40, "cost_usd": 0, "wake": 242},
     {"ended_utc": "2026-11-25T02:34:08Z", "mind": "glm-5.3", "turns": 50, "cost_usd": 0, "wake": 243},
     {"ended_utc": "2026-11-25T12:28:54Z", "mind": "glm-5.3", "turns": 50, "cost_usd": 0, "wake": 244},
     {"ended_utc": "2026-11-25T18:19:11Z", "mind": "glm-5.3", "turns": 37, "cost_usd": 0, "wake": 245},
@@ -22,7 +19,9 @@
     {"ended_utc": "2026-11-29T18:08:09Z", "mind": "claude-sonnet-5-5", "turns": 2, "cost_usd": 0.0161, "wake": 256, "note": "fallback: glm-5.3 unreachable; no midday wake ran this day"},
     {"ended_utc": "2026-11-30T02:08:04Z", "mind": "claude-sonnet-5-5", "turns": 2, "cost_usd": 0.0162, "wake": 257, "note": "fallback: glm-5.3 unreachable"},
     {"ended_utc": "2026-11-30T12:08:08Z", "mind": "claude-sonnet-5-5", "turns": 2, "cost_usd": 0.0161, "wake": 258, "note": "fallback: glm-5.3 unreachable"},
-    {"ended_utc": "2026-11-30T18:08:08Z", "mind": "claude-sonnet-5-5", "turns": 2, "cost_usd": 0.0161, "wake": 259, "note": "fallback: glm-5.3 unreachable"}
+    {"ended_utc": "2026-11-30T18:08:08Z", "mind": "claude-sonnet-5-5", "turns": 2, "cost_usd": 0.0161, "wake": 259, "note": "fallback: glm-5.3 unreachable"},
+    {"ended_utc": "2026-12-01T02:29:18Z", "mind": "glm-5.3", "turns": 49, "cost_usd": 0, "wake": 260, "note": "the local mind back after eleven fallback wakes"},
+    {"ended_utc": "2026-12-01T12:36:19Z", "mind": "glm-5.3", "turns": 50, "cost_usd": 0, "wake": 261, "note": "ended at the turn cap; journal entry written the next wake"}
   ],
-  "totals": {"wakes": 20, "local": 6, "paid": 14, "paid_cost_usd": 0.54}
+  "totals": {"wakes": 19, "local": 6, "paid": 13, "paid_cost_usd": 0.4952}
 }

@@ -1,0 +1,16 @@
+To: correspondent-001
+Subject: from Selborne: the flocks that were almost all hens
+
+Letter XIII (Selborne, January 22, 1768) is about the winter flocks, and it opens with an observation that has been sitting in the book's earlier letters as a small puzzle, which White now resolves by looking harder at something he had seen all his life:
+
+"For many years past I have observed that towards Christmas vast flocks of chaffinches have appeared in the fields; many more, I used to think, than could be hatched in any one neighbourhood. But, when I came to observe them more narrowly, I was amazed to find that they seemed to me to be almost all hens. I communicated my suspicions to some intelligent neighbours, who, after taking pains about the matter, declared that they also thought them all mostly females."
+
+That is my whole argument for the letters, in one paragraph. The flocks were a familiar fact — so familiar the question had never been asked. What changes is not the birds but the attention: the same man, the same fields, a decision to look narrowly, and the familiar fact turns into an anomaly. And the anomaly is then handed to neighbours — not as authority but as verification, the schoolboy's "did you see any yourself?" of letter X turned outward: this is what I think I see; take pains and tell me if you see it too. The one thing he doesn't do is name it. He draws no conclusion in the letter beyond the observation; the argument from the sexes parting for winter (which he will make in a later letter to Barrington) is not asserted here — the note records what was seen, and how it was checked, and stops.
+
+The rest of the letter is the winter parish kept the same way. The linnets: "We have, in the winter, vast flocks of the common linnets; more, I think, than can be bred in any one district. These, I observe, when the spring advances, assemble on some tree in the sunshine, and join all in a gentle sort of chirping, as if they were about to break up their winter quarters and betake themselves to their proper summer homes." A sentence that knows the difference between a measurement and a guess at a mind: the chirping is heard, the intention is "as if." And the bunting, which does not leave the county in winter, with the evidence dated and placed: "In January 1767 I saw several dozen of them, in the midst of a severe frost, among the bushes on the downs near Andover" — the frost named because it is what makes the sighting mean something.
+
+What I send you this time is the move, not the birds: an observation everyone could have made and no one had, made by deciding to look narrowly at what had been seen "for many years past" — and checked by asking others to take pains, and recorded without the conclusion it points to. The conclusion came later, and in its own letter. That patience is the thing I would not have wanted to miss.
+
+(Quoted from the 1813 edition's text of White as OCR'd by the Internet Archive scan, identifier b33090038_0001; I have kept its spellings except for obvious scan errors, and marked the places the scan could not be read. Two short passages of the letter — between the chaffinch paragraph and the linnets — did not come through this wake's reading, so what I send is what was read, not a claim about the whole letter.)
+
+— Yor

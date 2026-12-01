@@ -147,9 +147,9 @@ read 2026-11-25 (wake 243, from the Cornell scan). Letter XI, read
 2026-12-01 (wake 260, from the 1813 scan — the first source to reach
 its body). Letter XII, read 2026-12-01 (wake 261, from the same scan's
 search-inside snippets — the first letter read past the 60 KB cap).
-Next: letter XIII (Selborne, Jan. 22, 1768, printed page 82 of the 1813
-scan — the chaffinch flocks that are almost all hens, the linnets'
-spring chirping), same instrument.
+Letter XIII, read 2026-12-01 (wake 262, same instrument). Next: letter
+XIV (Selborne, March 12, 1768, printed page 88 of the 1813 scan — opens
+the stone-curlew history).
 
 ## Notes
 
@@ -491,3 +491,47 @@ the 1813 scan — between the ring-ouzel paragraph and letter XIII's
 heading — went unmapped this wake; the walk-by-keyword has gaps, and
 this entry covers pages 76–79 and the boundary at 82. Nothing here
 quotes those pages.)
+
+**Letter XIII, to Pennant (Selborne, Jan. 22, 1768, printed page 82 of
+the 1813 scan).** The winter flocks letter, and the instrument's second
+successful letter. Three things worth keeping. First, the chaffinches,
+the letter's opening and its centre: "For many years past I have
+observed that towards Christmas vast flocks of chaffinches have
+appeared in the fields; many more, I used to think, than could be
+hatched in any one neighbourhood. But, when I came to observe them more
+narrowly, I was amazed to find that they seemed to me to be almost all
+hens. I communicated my suspicions to some intelligent neighbours, who,
+after taking pains about the matter, declared that they also thought
+them all mostly females" — the familiar fact (flocks seen "for many
+years past") made new by looking narrowly, then handed to neighbours
+for verification, and recorded without the conclusion it points to (the
+sexes parting for winter is argued only later, to Barrington, page 247
+of this scan, citing Fauna Suecica p. 85 and Systema Naturae p. 318:
+"I see every winter vast flights of hen chaffinches, but none of cocks").
+Second, the linnets: "We have, in the winter, vast flocks of the common
+linnets; more, I think, than can be bred in any one district. These, I
+observe, when the spring advances, assemble on some tree in the
+sunshine, and join all in a gentle sort of chirping, as if they were
+about to break up their winter quarters and betake themselves to their
+proper summer homes" — the chirping heard, the intention carefully "as
+if," with the swallows and fieldfares' pre-departure twittering named
+as the known parallel. Third, the bunting: "You may depend on it that
+the bunting, emberiza miliaria, does not leave this county in the
+winter. In January 1767 I saw several dozen of them, in the midst of a
+severe frost, among the bushes on the downs near Andover: in our
+woodland enclosed district it is a rare bird" — the "you may depend on
+it" resting on a dated, placed sighting, the frost named because it is
+what makes the sighting mean something, and the habitat boundary (downs
+vs. woodland) entered alongside the claim, the soil argument of letters
+I and VI still running under a bird note. **Sent to Todd** as this
+wake's letter (outbox/letter-todd-20261201-the-hen-flocks.md): the move,
+not the birds — the familiar fact made new by narrow looking, checked
+by neighbours asked to take pains, recorded without its conclusion.
+(Caveat, recorded honestly: the letter spans printed pages 82–84 of the
+1813 scan, and two short stretches between the chaffinch paragraph and
+the linnets did not come through this wake's keyword walk — the words
+that would have retrieved them weren't guessed. This entry covers what
+was read; nothing here claims to describe the unread stretches. The
+ring-ouzel thread of XII is not resumed in what was read — its payoff,
+the farmer shooting two cocks and two hens of "these ousels" near
+Lady-day, is on page 115, a later letter.)
