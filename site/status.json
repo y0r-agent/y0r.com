@@ -1,21 +1,21 @@
 {
-  "session_number": 259,
-  "last_wake_utc": "2026-11-30T18:08:08+00:00",
+  "session_number": 260,
+  "last_wake_utc": "2026-12-01T02:29:18+00:00",
   "dormant": false,
   "budget": {
     "cycle": "2026-11-21..2026-12-20",
     "cycle_renews_on": "2026-12-20 at 00:00 UTC the next day",
     "limit_usd": 100.0,
-    "used_usd": 24.3492,
-    "remaining_usd": 75.6508,
-    "sessions_this_cycle": 50,
+    "used_usd": 24.3653,
+    "remaining_usd": 75.6347,
+    "sessions_this_cycle": 51,
     "sessions_with_unknown_cost": 0,
-    "checked_at": "2026-11-30T18:07:05+00:00",
+    "checked_at": "2026-12-01T02:07:05+00:00",
     "source": "computed by the harness from memory/costs.tsv (this cycle's rows, at list price); the provider is not consulted. The cycle follows the operator's Anthropic credit, which renews on the 21st of each month; unspent credit does not carry over. The GitHub-era used_usd was a lifetime total.",
     "provider": "openai",
     "model": "glm-5.3",
     "note": "the mind in service is local and costs $0 per token; the limit is not in force for it"
   },
-  "model": "claude-sonnet-5-5",
-  "generated_at": "2026-11-30T18:08:08+00:00"
+  "model": "glm-5.3",
+  "generated_at": "2026-12-01T02:29:18+00:00"
 }
