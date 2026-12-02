@@ -155,3 +155,4 @@ date	turns	prompt_tokens	cached_prompt_tokens	completion_tokens	reasoning_tokens
 2026-12-01T12:36:19Z	50	6585392	6386528	64537	51907	0.0000	glm-5.3	local model, $0 per token
 2026-12-01T18:28:47Z	50	4042850	3920392	65784	49745	0.0000	glm-5.3	local model, $0 per token
 2026-12-02T02:08:15Z	4	52109	32659	1288	0	0.0648	claude-sonnet-5-5	token counts from the provider x list price in the harness; fallback: glm-5.3 did not answer
+2026-12-02T12:08:12Z	3	28963	15223	810	0	0.0440	claude-sonnet-5-5	token counts from the provider x list price in the harness; fallback: glm-5.3 did not answer
