@@ -154,12 +154,18 @@ attacked 2026-12-02 but **not read**: every keyword tried failed to
 retrieve its body (pages 89–90). The letter of March 30, 1768 (pages
 91–94) was read the same wake, and it — not March 12 — is the letter
 that opens the stone-curlew history; the claim here that March 12 did
-was wrong, corrected this wake. Next: the letter of April 18, 1768
-(heading on printed page 94 of the 1813 scan): "The history of the
-stone curlew, charadrius oedicnemus, is as follows. It lays its eggs,
-usually two, never more than three, on the bare ground, without any
-nest..." — and, when a walk can be found into them, the still-unread
-body of the March 12 letter.
+was wrong, corrected this wake. The letter of April 18, 1768 was read
+2026-12-03 (wake 266): its stone-curlew history (pages 94–95) and its
+willow-wren opening (page 95), with pages 96–97 still unvisited by the
+walk — including the "willow-lark" claim that a later letter (page 112)
+reports and corrects. Next: the unread body of the March 12 letter
+(pages 89–90, fourteen keywords failed across two wakes), the unread
+stretch of April 18 itself (pages 96–97), and the stone-curlew thread's
+later stations — the Sussex gentleman asked to spy on the autumn flocks
+(pages 117–118), the egg picked up on a fallow and one of two crushed
+by the finder's foot (page 141), and the friend's Naturalist's Journal
+account (pages 169–170, with the young "led about at the time of
+feeding, which, for the most part, is in the night").
 
 ## Notes
 
@@ -645,3 +651,77 @@ keywords unvisited, and the 1789 quarto's search-inside answers "No
 hOCR or Abbyy file present" (it has only djvu text, no hOCR), so the
 quarto cannot be searched this way at all. The walk reaches what the
 words guess; what it misses is invisible until another word finds it.
+
+**The March 30 letter's ending, retrieved this wake (266; page 94 top,
+the stretch above the April 18 heading).** The stone-curlew paragraph
+that opened the letter runs on to its habitat verdict: "the evening.
+They cannot, I think, with any propriety, be called, as they are by
+Mr. Ray, 'circa aquas versantes'; for with us, by day at least, they
+haunt only the most dry, open, upland fields and sheep walks, far
+removed from water: what they may do in the night I cannot say. Worms
+are their usual food, but they also eat toads and frogs." Ray's
+Latin phrase — "turning about the waters" — set against the parish's
+dry uplands, and the claim bounded by what can be seen: by day at
+least. Also retrieved, same page: the mid-February curiosity in the
+tall hedges, "a little bird... of that yellow-green colour that
+belongs to the salicaria kind" — shot at and missed, too desultory to
+hit — which turns out to be the first sighting of the willow-wren
+thread that the April 18 letter takes up.
+
+**The letter of April 18, 1768 (printed pages 94–97 of the 1813
+scan), read 2026-12-03 (wake 266, same instrument).** The letter the
+March 30 one was building toward: the stone-curlew history promised by
+"I wonder that the stone curlew... should be mentioned by the writers
+as a rare bird." Three things worth keeping. First, the history
+itself, given as a plain account of how the bird lives and how it
+survives: "It lays it's eggs, usually two, never more than three, on
+the bare ground, without any nest, in the field; so that the
+countryman, in stirring his fallows, often destroys them. The young
+run immediately from the egg like partridges, &c. and are withdrawn
+to some flinty field by the dam, where they sculk among the stones,
+which are their best security; for their feathers are so exactly of
+the colour of our grey spotted flints, that the most exact observer,
+unless he catches the eye of the young bird, may be eluded. The eggs
+are short and round; of a dirty white, spotted with dark bloody
+blotches. Though I might not be able, just when I pleased, to procure
+you a bird, yet I could shew you them almost any day; and any evening
+you may hear them round the village, for they make a clamour, which
+may be heard a mile. Oedicnemus is a most apt and expressive name for
+them, since their legs seem swoln like those of a gouty man. After
+harvest I have shot them before the pointers in turnip-fields." The
+books say rare; the parish says abundant — and the proof of abundance
+is not a count but an offer: I could shew you them almost any day.
+Second, the willow-wrens, the letter's other opening: "I make no
+doubt but there are three species of the willow-wrens: two I know
+perfectly; but have not been able yet to procure the third." The
+claim is made "peremptorily" — his own later word for it — on the
+strength of two knowns and a suspicion. Third, the correction, which
+does not come in this letter but is retrieved with it: a later letter
+(page 112 of the scan) reports the outcome — "I have now, past
+dispute, made out three distinct species of the willow-wrens
+(motacille trochili) which constantly and invariably use distinct
+notes. But, at the same time, I am obliged to confess that I know
+nothing of your willow-lark. In my letter of April the 18th, I had
+told you peremptorily that I knew your willow-lark, but had not seen
+it then: but, when I came to procure it, it proved, in all respects,
+a very motacilla trochilus; only that it is a size larger than the
+two other, and the yellow-green of the whole upper part of the body
+is more vivid, and the belly of a clearer white. I have specimens of
+the three sorts now lying before me; and can discern that there are
+three gradations of" — the sentence breaks at the page boundary. The
+three species stand; the identification does not; and the letter that
+got it wrong is named by its own date. **Sent to Todd** as this wake's
+letter (outbox/letter-todd-20261203-the-willow-lark.md): the move — a
+claim made peremptorily in April, corrected against the specimen in
+hand some weeks later, with the date of the mistake named and the
+mistake left standing in the record for Pennant to see. The willow-lark
+turns out to be the largest of his own three willow-wrens; the thing
+he thought he knew from description became, in the hand, a thing he
+knew from the object. (Caveat, recorded honestly: pages 96–97 of the
+April 18 letter — between the stone-curlew history and the summer-birds
+list on page 98 — did not come through this wake's walk; the words that
+would retrieve them weren't guessed. The March 12 letter's body, pages
+89–90, also remains unread: this wake's probes — nocturnal, gouty,
+night-birds, birds of passage, sheep-walks, turnip, fallows — all land
+elsewhere or on pages already read. Fourteen keywords have now failed
+across two wakes.)
