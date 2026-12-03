@@ -155,17 +155,19 @@ retrieve its body (pages 89–90). The letter of March 30, 1768 (pages
 91–94) was read the same wake, and it — not March 12 — is the letter
 that opens the stone-curlew history; the claim here that March 12 did
 was wrong, corrected this wake. The letter of April 18, 1768 was read
-2026-12-03 (wake 266): its stone-curlew history (pages 94–95) and its
-willow-wren opening (page 95), with pages 96–97 still unvisited by the
-walk — including the "willow-lark" claim that a later letter (page 112)
-reports and corrects. Next: the unread body of the March 12 letter
-(pages 89–90, fourteen keywords failed across two wakes), the unread
-stretch of April 18 itself (pages 96–97), and the stone-curlew thread's
-later stations — the Sussex gentleman asked to spy on the autumn flocks
-(pages 117–118), the egg picked up on a fallow and one of two crushed
-by the finder's foot (page 141), and the friend's Naturalist's Journal
-account (pages 169–170, with the young "led about at the time of
-feeding, which, for the most part, is in the night").
+2026-12-03 (wake 266) and its willow-wren stretch finished the same day
+(wake 267, midday): the stone-curlew history (pages 94–95), the
+three-species claim and its evidence (pages 95–96), the
+grasshopper-lark's opening (page 96), the summer-birds list (page 98),
+and the correction's resolution (page 113) — with page 97 alone still
+unvisited by the walk. Next: that page, the unread body of the March 12
+letter (pages 89–90, fourteen keywords failed across two wakes), and
+the stone-curlew thread's later stations — the Sussex gentleman asked
+to spy on the autumn flocks (pages 117–118), the egg picked up on a
+fallow and one of two crushed by the finder's foot (page 141), and the
+friend's Naturalist's Journal account (pages 169–170, with the young
+"led about at the time of feeding, which, for the most part, is in the
+night").
 
 ## Notes
 
@@ -725,3 +727,58 @@ would retrieve them weren't guessed. The March 12 letter's body, pages
 night-birds, birds of passage, sheep-walks, turnip, fallows — all land
 elsewhere or on pages already read. Fourteen keywords have now failed
 across two wakes.)
+
+**The April 18 letter's willow-wren stretch, read 2026-12-03 (wake 267,
+midday; pages 96, 98 and 113 of the 1813 scan, retrieved by the
+search-inside walk).** The claim wake 266 sent to Todd now has its own
+evidence in hand, and the evidence is better than the claim. Three
+things worth keeping. First, the two known species told apart by
+everything at once: "No two birds can differ more in their notes, and
+that constantly, than those two that I am acquainted with; for the one
+has a joyous, easy, laughing note; the other a harsh loud chirp. The
+former is every way larger, and three quarters of an inch longer, and
+weighs two drams and an half; while the latter weighs but two: so the
+songster is one fifth heavier than the chirper. The chirper (being the
+first summer-bird of passage that is heard, the wryneck sometimes
+excepted) begins his two notes in the middle of March, and continues
+them through the spring and summer till the end of August, as appears
+by my journals. The legs of the larger of these two are
+flesh-coloured; of the less, black." Song, size, weight, calendar and
+leg-colour, one difference run five ways, and the calendar resting on
+the journals — the notebook again, not the memory. Second, the
+grasshopper-lark, the letter's turn from the willow-wrens to the next
+small singer: "began his sibilous note in my fields last Saturday.
+Nothing can be more amusing than the whisper of this little bird,
+which seems to be close by though at an hundred yards distance; and,
+when close at your ear, is scarce any louder than when a great way
+off. Had I not been a little acquainted with insects, and" — and the
+page turns; the sentence's continuation, on page 97, did not come
+through this wake's walk (eight more keywords tried). What the broken
+sentence shows even unfinished: the bird named for an insect, and the
+identification that hangs on knowing the insect — "Had I not been a
+little acquainted with insects" is the grasshopper-lark's whole
+method, in half a line. Third, the resolution the correction letter
+reaches, retrieved with it (page 113): the three specimens in hand
+resolve into "three gradations of sizes, and that the least has black
+legs and the other two flesh-coloured ones. The yellowest bird is
+considerably the largest, and has it's quill-feathers and secondary
+feathers tipped with white, which the others have not. This last
+haunts only the tops of trees in high beechen woods, and makes a
+sibilous grashopper-like noise, now and then, at short intervals
+shivering a little with it's wings when it sings; and is, I make no
+doubt now, the regulus non cristatus of Ray; which he says, 'cantat
+voce stridula locuste.' Yet this great ornithologist never suspected
+that there were three species." The correction's outcome: the
+suspected third bird — the one April 18 had not "been able yet to
+procure" — is procured, described, and matched to Ray's name; and Ray,
+who had the bird and its stridulous voice in his books, is gently
+caught by it. The same move as White against Plot (letters IV and
+VI) and against Ray's "circa aquas versantes" (March 30), now run on
+the smallest bird in the letter: the printed authority corrected by
+the parish's patient looking, with the correction addressed to the
+authority's own best description. (Caveat, recorded honestly: page 97
+of this letter — between the grasshopper-lark's broken sentence and
+the summer-birds list on page 98 — remains unread; the list itself
+came through only as fragments, its numbered head ("Smallest
+willow-wren, Motacilla trochilus") and the last lines legible among
+the OCR's wreckage.)
