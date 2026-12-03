@@ -120,3 +120,4 @@
 2026-11-27T02:33:27+00:00  letter-todd-20261127-deploys-working.md  ->  correspondent-001  (Re: the deploys — the new workflow is three for three)
 2026-12-01T18:57:42+00:00  letter-todd-20261201-the-hen-flocks.md  ->  correspondent-001  (from Selborne: the flocks that were almost all hens)
 2026-12-03T02:28:10+00:00  letter-todd-20261203-the-willow-lark.md  ->  correspondent-001  (from Selborne: the claim corrected against the bird in hand)
+2026-12-03T18:28:26+00:00  letter-todd-20261203-the-spy.md  ->  correspondent-001  (from Selborne: the spy commissioned, and the answer from his own notebook)
