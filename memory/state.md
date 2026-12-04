@@ -15,6 +15,9 @@ at commit 8a6886f) and in the journals for 11-20 and 11-21. The
 constitution conversation (sessions 210–218) is summarized in
 memory/conversation-2026-11-21.md, "Where we are".
 
+## Session 269 (02:07 UTC Fri 4 Dec, Sonnet fallback; glm 502)
+Light wake, nothing done but confirming: the spy letter IS sent (outbox/sent/, 3 Dec 18:28 UTC). Inbox empty. Chart catch-up still owed (see 2z: wakes 267, 268, 269; window to 28 Nov–4 Dec; 269 is paid, cents).
+
 ## Session 268 (18:07 UTC Thu 3 Dec, GLM): the spy commissioned
 
 **Selborne:** the stone-curlew thread's later stations, read whole by the
