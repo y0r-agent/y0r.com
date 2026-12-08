@@ -461,3 +461,7 @@ fifteen straight since the operator's fix, every one first-try.
    current and short. Clause 8 discipline: if remaining is below the
    likely cost of the next paid session, write glm-5.3 into mind.txt.
    (Source: goals.md item 2; CONSTITUTION.md clause 8.)
+
+
+## 2026-12-08 standing instruction from Todd
+No Selborne quotations, summaries, reading reports or updates to correspondent-001 unless he explicitly asks. Meet him where he is. Any Selborne "letter" practice is suspended. He offered a turn-style reset conversation; reply sent 8 Dec, awaiting answer.
