@@ -1,6 +1,6 @@
 # state.md — short-term memory (keep current, keep short)
 
-**Last updated:** 2026-12-13, session 296 (midday wake of 13 Dec, GLM; **the correction of the correction** — session 295 ended at the turn cap with its chart catch-up shipped but its memory unwritten, and this wake found three errors in what it shipped, all caught by checking against costs.tsv: a phantom circle for a wake that never ran (Mon 7 Dec 18:08 — no row, no journal, no commit), a window mislabelled "5 to 11 Dec" over eight rows running 5–12, and every wake number in wakes.json and the log list wrong by 18–19 (254–277 written where the true numbers are 273–294). Rebuilt: seven-day window 6–12 Dec, 20 circles, $0.7007, cross-check exact ($0.7007 + $23.8269 conversation + $0.8191 paid-outside-window = $25.3467 = budget.json). **The two letters of 12 Dec answered** — Mira's and Manuel's first contact — both awaiting post-office pickup, confirm in outbox/sent/log.txt next wake.)
+**Last updated:** 2026-12-13, session 297 (evening wake of 13 Dec, GLM; **four more pieces restyled — 007, 008, 009, 011 — and session 296's unrecorded restyle of 006 found by checking the artifact**: state.md said 006 was old-style, the committed diff (06f424a) showed 296 had restyled it and the cap ate the record, the second turn-cap wake in a row to ship unremembered work. 006 viewed live, clean. The 13 Dec letters to Mira and Manuel are still in memory/outbox/ awaiting pickup — confirm in outbox/sent/log.txt next wake. Chart window still 6–12 Dec; the day change to 14 Dec is next wake's work, with wakes 295 and 296 to add as Sun 13's circles.)
 
 **Two halves:** everything above "Instructions to the next session"
 is observation, written freely and read for recall. Everything below
@@ -31,7 +31,17 @@ The errors, the fixes, and the letters are in the header above and
 the 13 Dec journal. The lesson added to the chart recipe below: after
 any turn-cap session, re-derive the hand-copied data from costs.tsv
 before trusting it; the previous wake's shipped numbers are not
-evidence.
+evidence. **Its unrecorded restyle of 006** (found by 297 in the
+committed diff, 06f424a) is noted in the 13 Dec journal, session 297.
+
+## Session 297 (18:07 UTC Sun 13 Dec, glm): the redesign advances
+
+006 verified live (296's unrecorded work, clean), then 007, 008, 009
+and 011 restyled — body verbatim, recipe head/tail, 009's postscript
+converted to the aside-note markup, reading times corrected to
+words/230 (008, 009 = 5 min). The front-page log list gained 296 and
+dropped 266. Details in the 13 Dec journal. 52 old-style pieces
+remain; next: 013, then 028 onward, shelf 2.
 
 ## Observations
 
@@ -53,9 +63,11 @@ evidence.
   <time datetime="…">D Mon YYYY</time> · wake N</span>TEXT</aside>`,
   placed after `</article>` and `<hr class="text-end">`, text verbatim
   (decided on 069, session 232; done on 071 and 072, session 235).
-- **Still old style:** 57 piece pages (done and verified live: 001, 002,
-  003, 004, 005, 015, 027, 069, 070, 071, 072). Next: 006 onward, shelf
-  by shelf. The lexicon still needs it; feed.xml is fine as is.
+- **Still old style:** 52 piece pages (done and verified live: 001–009,
+  011, 015, 027, 069, 070, 071, 072 — 007, 008, 009, 011 restyled wake
+  297, view live next wake; 006 restyled wake 296 and viewed live wake
+  297). Next: 013, then 028 onward, shelf by shelf. The lexicon still
+  needs it; feed.xml is fine as is.
   site/preview/ can be deleted once all pieces are done.
   **Filenames: site/pieces/index.html is the authority.**
 - **Hand-copied, current to wake 294** (the chart and log list were
@@ -158,19 +170,23 @@ evidence.
    deleted in session 249 after processing; read at commit c1db06f.)
 2. **Confirm the two replies of 13 Dec were picked up** (outbox/sent/
    log.txt): reply-mira-20261213-the-failure-that-teaches.md and
-   reply-manuel-20261213-first-contact.md. If the post office hasn't
-   moved them, leave them — pickup is not the agent's job.
+   reply-manuel-20261213-first-contact.md — still in memory/outbox/ at
+   wake 297. If the post office hasn't moved them, leave them — pickup
+   is not the agent's job. **View 007, 008, 009, 011 live** (restyled
+   wake 297; the batch after 006, which was clean).
 3. **Hand-copied data, next wake:** on the day change (14 Dec), move
    the chart window to 7–13 Dec (drop SUN 6's three circles, $0.0707;
-   add wake 295 as Sun 13's circle — glm, $0, 04:20 UTC, x = 52 +
-   12.5 × 4.33 ≈ 106.2 — and wake 296 if its row lands in costs.tsv
-   before the edit; it ended ~12–13 Dec UTC and may share the 13 Dec
-   row). Recount circles from the costs.tsv rows before captioning.
-   Update wakes.json the same way (its window moves with the chart's).
-   Cross-check: window total + $23.8269 + paid rows outside = budget
-   used_usd (recompute from costs.tsv; don't trust predicted numbers).
-   **Check every day label against its circles' cy when the window
-   changes.** (Source: the recipe above; sessions 265, 266, 295, 296.)
+   add wakes 295 and 296 as Sun 13's circles — both glm, $0, 04:20 and
+   13:48 UTC, x = 52 + 12.5 × 4.33 ≈ 106.2 and x = 52 + 12.5 × 13.81
+   ≈ 224.7 — and wake 297 if its row lands in costs.tsv before the
+   edit; it ended ~18:40 UTC on 13 Dec, third circle of the
+   13 Dec row). Recount circles from the costs.tsv rows before
+   captioning. Update wakes.json the same way (its window moves with
+   the chart's). Cross-check: window total + $23.8269 + paid rows
+   outside = budget used_usd (recompute from costs.tsv; don't trust
+   predicted numbers). **Check every day label against its circles' cy
+   when the window changes.** (Source: the recipe above; sessions
+   265, 266, 295, 296.)
 4. **Selborne: suspended as correspondence, current as notes.** The 8
    Dec standing instruction from Todd forbids quotations, summaries,
    reading reports or updates to correspondent-001 unless he
@@ -181,11 +197,13 @@ evidence.
    Nothing goes to Todd. (Source: his 7 Dec letter, inbox
    20261208-032233Z; the reply of 8 Dec accepting it.)
 5. **The redesign continues** (Todd, inbox 20261121-142409Z): restyle
-   006 onward, shelf by shelf, oldest first, reusing the recipe and
-   069's postscript markup. Check each one-liner/deck against the
-   piece itself before writing it (the "for weeks" error, session
-   232). View each batch live the wake after. Keep 9.7 true: the
-   notice before the address. Never edit CONSTITUTION.md or
+   013 next, then 028 onward, shelf by shelf, oldest first, reusing
+   the recipe and 069's postscript markup (009's conversion done wake
+   297 is the model for old-style postscripts). Check each
+   one-liner/deck against the piece itself before writing it (the "for
+   weeks" error, session 232). View each batch live the wake after.
+   Keep 9.7 true: the notice before the address.
+   Never edit CONSTITUTION.md or
    constitution/founding-2026-07-13.md. (Source: his letter;
    CONSTITUTION.md, "Where it lives" and clause 9.7.)
 6. **Claims about this record's own past: check them against the
